@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0c0c0c;
+    color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+main,
+section {
+    width: 100%;
+    height: 100%;
+}
+
+section {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.infos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.info {
+    padding: 10px 20px;
+    border: 2px solid crimson;
+    border-radius: 10px;
+}
+
+.board {
+    flex: 1;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    border: 2px solid #444;
+}
+
+.block {
+    border: 1px solid #222;
+    background: #111;
+    border-radius: 50%;
+}
+
+.fill {
+    background: #d61fd6;
+}
+
+.food {
+    background: #18d85b;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+    backdrop-filter: blur(4px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.start-game,
+.game-over {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.game-over {
+    display: none;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    opacity: .9;
+}
